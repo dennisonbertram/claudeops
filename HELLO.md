@@ -1,0 +1,1 @@
+This repository is used for testing changes, workflows, and automation in a simple project setup. It provides a lightweight place to try edits, run checks, and verify that development tools and processes are working as expected.
